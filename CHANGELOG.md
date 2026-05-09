@@ -21,6 +21,10 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/spec/v2.0.0.h
   - `logo.svg` - Logotipo del sistema en formato vectorial.
   - `pizza.png` - Favicon e imagen representativa del restaurante.
 
+### Documentación
+- **LICENSE** - Licencia MIT agregada al proyecto.
+- **CHANGELOG.md** - Historial de versiones documentado oficialmente.
+
 ### Módulos Funcionales Implementados
 - **Módulo de Autenticación:** Gestión de usuarios con roles (admin, mesero, cocinero, cajero) y datos precargados.
 - **Módulo de Menú Digital:** Visualización, filtrado por categorías y operaciones CRUD para platos.
@@ -67,6 +71,16 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/spec/v2.0.0.h
   - `js/script.js` (nuevo)
 - **Estadísticas:** 7 archivos cambiados, 3552 inserciones(+).
 
+### Commit: `[hash_del_commit]` - "docs: agregar licencia MIT al proyecto"
+- **Fecha:** 2026-05-08
+- **Descripción:** Se incorpora la licencia MIT al repositorio para definir los términos de uso, distribución y modificación del software.
+- **Archivos afectados:** `LICENSE` (nuevo)
+
+### Commit: `[hash_del_commit]` - "docs: agregar CHANGELOG.md con historial de versiones"
+- **Fecha:** 2026-05-08
+- **Descripción:** Se documenta oficialmente el historial de cambios del proyecto, siguiendo el formato Keep a Changelog.
+- **Archivos afectados:** `CHANGELOG.md` (nuevo)
+
 ---
 
 ## Próximas Versiones (Planificadas)
@@ -99,6 +113,7 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/spec/v2.0.0.h
 - **Próxima rama de desarrollo:** `develop`
 - **Política de versionado:** SemVer (Major.Minor.Patch)
 - **Convención de mensajes de commit:** Formato convencional (ej: `feat:`, `fix:`, `docs:`, `style:`)
+- **Licencia:** MIT (ver archivo `LICENSE` para detalles completos)
 - **Repositorio oficial:** https://github.com/geriuz/La-Fogata-SIGR.git
 
 ---
